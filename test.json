@@ -1,0 +1,18 @@
+{
+    "NTC_interval": 1000,
+    "TPSgazi_interval": 2000,
+    "Brake_interval": 3000,
+    "Suspension_interval": 4000,
+    "TPS5_min": 0,
+    "TPS5_max": 1023,
+    "TPS12_min": 0,
+    "TPS12_max": 4095,
+    "BrakeTravel_min": 0,
+    "BrakeTravel_max": 100,
+    "STrFR_min": 0,
+    "STrFR_max": 100,
+    "STrFL_min": 0,
+    "STrFL_max": 100,
+    "STrFR_calibration_max": 500,
+    "STrFL_calibration_max": 500
+}
